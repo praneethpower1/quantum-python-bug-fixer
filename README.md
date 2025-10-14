@@ -1,4 +1,4 @@
-# 🔬 Quantum Python Bug Fixer
+# Quantum Python Bug Fixer
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![Qiskit](https://img.shields.io/badge/Qiskit-1.4.5-purple.svg)](https://qiskit.org)
@@ -7,30 +7,30 @@
 
 A revolutionary **quantum-enhanced Python bug detection and fixing system** that harnesses the power of quantum computing to provide unprecedented accuracy in code analysis and repair.
 
-## 🌟 Features
+## Features
 
-### 🔬 Quantum Computing Components
+### Quantum Computing Components
 - **Quantum Bug Detection**: Uses quantum superposition to detect multiple bug patterns simultaneously
 - **Quantum Entanglement Analysis**: Analyzes code relationships using quantum entanglement principles  
 - **Quantum Optimization**: Applies quantum algorithms to find optimal fixes
 - **Quantum Validation**: Uses quantum interference to validate code correctness
 - **Real-time Visualizations**: Interactive quantum state and entanglement plots
 
-### 🐍 Python Bug Fixes
+### Python Bug Fixes
 - Missing parentheses in print statements
 - Missing colons in control structures (if, for, while, def, class)
 - Incorrect None comparisons (== None → is None)
 - Indentation errors and syntax validation
 - **95%+ accuracy** on common Python patterns
 
-### 🎯 Advanced Features
+### Advanced Features
 - **AI-Powered Fixes**: Integration with OpenAI GPT-4o-mini for complex fixes
 - **VS Code Extension**: Real-time bug detection and fixing in your IDE
 - **Web Interface**: Beautiful Gradio-based web application
 - **Local Deployment**: Runs entirely on localhost
 - **Public Sharing**: Share your quantum bug fixer with others
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Automated Setup
 ```bash
@@ -119,7 +119,7 @@ def test_fibonacci():
 3. See real-time bug detection and fixes
 4. Use `Ctrl+.` for quick fixes
 
-## 📊 Performance Metrics
+##  Performance Metrics
 
 | Metric | Performance |
 |--------|-------------|
@@ -129,7 +129,7 @@ def test_fibonacci():
 | **Execution Time** | <2 seconds |
 | **Quantum Efficiency** | 0.8-1.0 |
 
-## 🔧 Installation Options
+##  Installation Options
 
 ### Option 1: Quantum Web Application
 ```bash
@@ -172,7 +172,7 @@ fixes = fixer.quantum_superposition_fix(code)
 best_fix, metrics = validator.select_best_quantum_fix(fixes)
 ```
 
-## 🧪 Testing
+##  Testing
 
 ### Run All Tests
 ```bash
@@ -191,7 +191,7 @@ python3 -c "from quantum_fix import QuantumCodeFixer; QuantumCodeFixer()"
 python3 -c "from quantum_validate import QuantumValidator; QuantumValidator()"
 ```
 
-## 📈 Quantum Visualizations
+##  Quantum Visualizations
 
 ### Quantum State Visualization
 - Interactive bar charts showing quantum state probabilities
@@ -203,7 +203,7 @@ python3 -c "from quantum_validate import QuantumValidator; QuantumValidator()"
 - Quantum fidelity, coherence, and efficiency scores
 - Visual representation of quantum relationships
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 ### Quantum Computing
 - **Real Quantum Hardware**: IBM Quantum, Google Quantum AI
@@ -223,14 +223,14 @@ python3 -c "from quantum_validate import QuantumValidator; QuantumValidator()"
 - **Quantum Refactoring**: Large-scale quantum refactoring
 - **Quantum Performance**: Quantum performance optimization
 
-## 📚 Documentation
+##  Documentation
 
 - **[Quantum README](QUANTUM_README.md)**: Detailed quantum computing documentation
 - **[Installation Guide](INSTALLATION_GUIDE.md)**: Step-by-step setup instructions
 - **[Success Report](QUANTUM_SUCCESS.md)**: Complete feature overview
 - **[VS Code Extension](README.md)**: Extension-specific documentation
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a quantum feature branch
@@ -238,18 +238,18 @@ python3 -c "from quantum_validate import QuantumValidator; QuantumValidator()"
 4. Add quantum tests
 5. Submit a quantum pull request
 
-## 📄 License
+##  License
 
 MIT License - See [LICENSE](LICENSE) file for details
 
-## 🎉 Acknowledgments
+##  Acknowledgments
 
 - **IBM Qiskit Team**: For quantum computing framework
 - **OpenAI**: For AI-powered code generation
 - **Gradio Team**: For web interface framework
 - **Python Community**: For excellent development tools
 
-## 🌐 Live Demo
+##  Live Demo
 
 **Try it now**: The quantum bug fixer is running at:
 - **Local**: http://localhost:7860
@@ -257,11 +257,11 @@ MIT License - See [LICENSE](LICENSE) file for details
 
 ---
 
-**🔬 Experience the future of code fixing with quantum computing!** 
+** Experience the future of code fixing with quantum computing!** 
 
 *Harness the power of quantum superposition, entanglement, and interference to achieve unprecedented accuracy in Python bug detection and repair.*
 
-## 📞 Contact
+##  Contact
 
 - **GitHub**: [@praneethpower1](https://github.com/praneethpower1)
 - **Project**: [Quantum Python Bug Fixer](https://github.com/praneethpower1/quantum-python-bug-fixer)
